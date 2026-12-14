@@ -4,7 +4,7 @@ Tags: zoho inventory, woocommerce, sales orders, inventory, zoho
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -50,7 +50,9 @@ Send WooCommerce orders to Zoho Inventory as sales orders, with the customer fou
 * Stock levels brought from Zoho Inventory into WooCommerce
 * Past orders sent in bulk, and a queue that retries a failed send on its own
 
-[Learn more about the Pro version](https://wpintegrations.net/plugins/)
+[Learn more about the Pro version](https://wpintegrations.net/plugins/connect-woocommerce-to-zoho-inventory/)
+
+The full walkthrough is in the [getting-started guide](https://wpintegrations.net/docs/woocommerce-zoho-inventory-getting-started/).
 
 = Source code and third-party libraries =
 
@@ -142,6 +144,9 @@ The **Logs** tab shows every delivery with the full request and response.
 6. Settings: your Zoho Inventory connection, and how long delivery logs are kept.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fix: the Pro link in the plugin now opens the WooCommerce to Zoho Inventory product page.
 
 = 1.0.0 =
 * Initial release: WooCommerce orders → Zoho Inventory sales orders when they reach a chosen status, customers found by email or created with their addresses, a Zoho Inventory box on the order screen, order lines matched to items by SKU, shipping, discount and tax carried over, confirmed or draft sales orders, every Zoho data centre, HPOS and block checkout compatibility, a delivery log, and encrypted credential storage.
