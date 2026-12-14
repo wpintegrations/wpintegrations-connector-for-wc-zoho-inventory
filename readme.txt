@@ -2,7 +2,7 @@
 Contributors: wpintegrations
 Tags: zoho inventory, woocommerce, sales orders, inventory, zoho
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPLv2 or later
@@ -131,6 +131,15 @@ In `resources/js/` inside the plugin, and publicly at [github.com/wpintegrations
 = Where do I see errors? =
 
 The **Logs** tab shows every delivery with the full request and response.
+
+== Screenshots ==
+
+1. Where orders go: a Zoho Inventory sales order for each WooCommerce order.
+2. Name the integration and choose the order status that sends an order: Processing, a paid order, by default.
+3. Pick the organization, map the customer's name and email, and mark the sales order as confirmed or leave it as a draft.
+4. Every integration in one list, each with its own order status, switched on or off with a click.
+5. The delivery log: every sales order created, with any order line that had no matching SKU.
+6. Settings: your Zoho Inventory connection, and how long delivery logs are kept.
 
 == Changelog ==
 
