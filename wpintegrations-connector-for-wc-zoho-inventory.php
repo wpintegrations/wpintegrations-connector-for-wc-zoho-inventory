@@ -3,7 +3,7 @@
  * Plugin Name:       WPIntegrations Connector with Zoho Inventory for WooCommerce
  * Plugin URI:        https://wpintegrations.net/plugins/connect-woocommerce-to-zoho-inventory/
  * Description:       Send WooCommerce orders to Zoho Inventory as sales orders, with the customer found or created by email and order lines matched to items by SKU. Not affiliated with WooCommerce or Zoho.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.2
  * Requires Plugins:  woocommerce
  * Requires PHP:      7.4
@@ -42,7 +42,7 @@ if ( $wpi_wczi_pro_alive ) {
 	return;
 }
 
-define( 'WPI_WCZI_VERSION', '1.0.1' );
+define( 'WPI_WCZI_VERSION', '1.0.2' );
 define( 'WPI_WCZI_FILE', __FILE__ );
 define( 'WPI_WCZI_PATH', plugin_dir_path( __FILE__ ) );
 define( 'WPI_WCZI_URL', plugin_dir_url( __FILE__ ) );

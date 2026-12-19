@@ -4,7 +4,7 @@ Tags: zoho inventory, woocommerce, sales orders, inventory, zoho
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -144,6 +144,9 @@ The **Logs** tab shows every delivery with the full request and response.
 6. Settings: your Zoho Inventory connection, and how long delivery logs are kept.
 
 == Changelog ==
+
+= 1.0.2 =
+* New: after several deliveries in a row have worked, the plugin's own screen asks once for a review. Close it and it does not come back.
 
 = 1.0.1 =
 * Fix: the Pro link in the plugin now opens the WooCommerce to Zoho Inventory product page.

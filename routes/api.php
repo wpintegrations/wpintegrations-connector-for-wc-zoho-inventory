@@ -10,6 +10,7 @@ use WPIntegrations\WcZohoInventory\Http\Controllers\FlowController;
 use WPIntegrations\WcZohoInventory\Http\Controllers\LogController;
 use WPIntegrations\WcZohoInventory\Http\Controllers\MetaController;
 use WPIntegrations\WcZohoInventory\Http\Controllers\OAuthController;
+use WPIntegrations\WcZohoInventory\Http\Controllers\ReviewController;
 use WPIntegrations\WcZohoInventory\Http\Controllers\SettingsController;
 
 defined( 'ABSPATH' ) || exit;
@@ -38,6 +39,8 @@ return static function ( WPIntegrations\WcZohoInventory\Http\Router $router ): v
 	$router->get( '/logs', array( LogController::class, 'index' ) );
 	$router->post( '/logs/delete', array( LogController::class, 'destroy' ) );
 	$router->post( '/logs/clear', array( LogController::class, 'clear' ) );
+
+	$router->post( '/review/dismiss', array( ReviewController::class, 'dismiss' ) );
 
 	$router->get( '/settings', array( SettingsController::class, 'show' ) );
 	$router->post( '/settings', array( SettingsController::class, 'update' ) );

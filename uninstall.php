@@ -36,6 +36,7 @@ delete_option( 'wpi_wczi_settings' );
 delete_option( 'wpi_wczi_version' );
 delete_option( 'wpi_wczi_migrations' );
 delete_option( 'wpi_wczi_recent_shapes' );
+delete_option( 'wpi_wczi_review_dismissed' );
 
 // Transients: the order-field cache, plus cached Zoho lookups swept by prefix.
 delete_transient( 'wpi_wczi_wc_fields' );

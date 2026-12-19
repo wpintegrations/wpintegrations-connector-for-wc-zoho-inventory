@@ -9,6 +9,7 @@ namespace WPIntegrations\WcZohoInventory\Providers;
 
 use WPIntegrations\WcZohoInventory\Admin\OrderMetaBox;
 use WPIntegrations\WcZohoInventory\Core\ServiceProvider;
+use WPIntegrations\WcZohoInventory\Services\ReviewPrompt;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -190,11 +191,12 @@ final class AdminServiceProvider extends ServiceProvider {
 
 		return 'window.wpi_wcziBoot = ' . wp_json_encode(
 			array(
-				'restUrl' => esc_url_raw( rest_url( WPI_WCZI_REST_NS ) ),
-				'nonce'   => wp_create_nonce( 'wp_rest' ),
-				'version' => WPI_WCZI_VERSION,
-				'tab'     => $tab,
-				'tabUrls' => $tab_urls,
+				'restUrl'   => esc_url_raw( rest_url( WPI_WCZI_REST_NS ) ),
+				'nonce'     => wp_create_nonce( 'wp_rest' ),
+				'version'   => WPI_WCZI_VERSION,
+				'tab'       => $tab,
+				'tabUrls'   => $tab_urls,
+				'askReview' => $this->app->make( ReviewPrompt::class )->is_due(),
 			)
 		) . ';';
 	}
